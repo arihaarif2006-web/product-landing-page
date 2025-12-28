@@ -1,0 +1,164 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    color: #ffffff;
+    font-family: 'Barlow';
+    text-transform: uppercase;
+}
+.background{
+ background: linear-gradient(#000000, #1e1e1e);
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    height: 800px;
+}
+.navbar{
+    padding-top: 30px;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 70px;
+    justify-content: center;
+}
+.nav li{
+    cursor: pointer;
+}
+.sale{
+    background-color: #2C6431;
+    border-radius: 25%;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+.photo{
+    cursor: pointer;
+    padding-left: 25px;
+    padding-top: 100px;
+    max-height:500px;
+    width: auto;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+  align-items: flex-end; }
+.logo{
+    margin-right: 100px;
+    padding-top : 70px;
+    height: auto;
+    width: 300px;
+}
+.big{
+    text-align: right;
+font-weight: normal;
+font-size: 85px;
+font-family: 'oswald';
+}
+.small{
+    text-align: right;
+    font-size: 30px;
+    letter-spacing: 7px;
+}
+.para{
+    text-align: right;
+    line-height: 25px;
+    text-transform: none;
+    padding-bottom: 30px;
+}
+.price{
+    text-align: right;
+    padding: 15px 0;
+    font-weight: bold;
+    font-size: 30px;
+}
+.side-text {
+  position: absolute;
+  right: 20px;        
+  top: 50%;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 8px;
+  background-color: #3E4353;
+  height: 100%;
+  width: 25px;
+  text-align: center;
+  padding-right: 15px;
+}
+.button{
+    background-color: #2C6431;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+  padding: 10px 30px;
+font-weight: bold;
+font-size: 15px;
+}
+.button:hover{
+    background-color: #27582b;
+}
+@media (max-width: 600px) {
+
+  .nav {
+    gap: 25px;
+    font-size: 12px;
+  }
+
+  .main {
+    background: linear-gradient(#000000, #1e1e1e);
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text {
+    align-items: center;
+    padding: 20px;
+  }
+
+  .big {
+    font-size: 50px;
+    text-align: center;
+  }
+  .small {
+    font-size: 18px;
+    letter-spacing: 3px;
+    text-align: center;
+  }
+
+  .para {
+    text-align: center;
+    font-size: 12px;
+    line-height: 20px;
+  }
+.logo{
+    margin-right: 0;
+}
+  .price {
+    font-size: 24px;
+  }
+
+  .side-text {
+    display: none; 
+  }
+  
+}
+@media (max-width: 1024px) {
+
+.photo{
+    margin-top: 50px;
+    max-width: 350px;
+}
+
+.logo{
+    padding-top: 15px;
+}
+.para{
+    font-size: small;
+}
+}
+
+
